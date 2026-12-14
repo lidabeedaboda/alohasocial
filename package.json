@@ -1,0 +1,16 @@
+{
+  "name": "aloha-social-stream",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "vercel": "^48.1.0"
+  }
+}
